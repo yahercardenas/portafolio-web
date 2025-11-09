@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lenguajes de Script</title>
+    <!-- Link to fontawesome for inserting social media icons-->
+    <script src="https://kit.fontawesome.com/62ea397d3a.js" crossorigin="anonymous"></script>
+    <!-- Link icons tittle-->
+    <link rel="icon" href="/icons/script.png" type="image/x-icon">
+    <!-- link to css file -->
+    <link rel="stylesheet" type="text/css" href="actividad4.css">
+</head>
+<!--Header-->
+<header class="site-header inicio">
+    <div>
+        <h1 class="titulopagina">Lenguajes de Script</h1>
+    </div>
+    <!--Navigation-->
+    <nav class="navbar">
+        <a href="#home" class="logo">YaherDev</a>
+        <ul class="nav-links">
+            <li><a href="/semantica/my-profile.html">Home</a></li>
+            <li><a href="/semantica/my-profile.html#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<!--Container Div-->
+<div class="container">
+    <!--Main-->
+    <main>
+        <!--Definiciones Section-->
+        <section class="definiciones">
+            <h2>Lenguajes de Script</h2>
+            <p>Los lenguajes de script como <strong>PHP</strong> y <strong>JavaScript</strong> son fundamentales en
+                el desarrollo web moderno, permitiendo crear sitios dinámicos e interactivos. Este documento explora
+                sus definiciones, características, comandos básicos y su interacción con bases de datos, destacando
+                <strong>MySQL</strong> para PHP y <strong>JDBC</strong> para Java. Además, se aborda el concepto de
+                <strong>capas en JavaScript</strong> y su manejo en el desarrollo frontend y backend.
+            </p><br>
+            <p>A diferencia de los lenguajes compilados, los lenguajes de scripting se interpretan en tiempo real,
+                lo que significa que el código se ejecuta línea por línea sin necesidad de una compilación previa.
+                Esto los hace ideales para tareas que requieren flexibilidad y rapidez, como la automatización de
+                procesos, la interacción con aplicaciones web o la manipulación de archivos.</p><br>
+            <h3>Características Principales:</h3>
+            <ul>
+                <li><strong>Interpretados:</strong> No requieren compilación.</li>
+                <li><strong>Dinámicos:</strong> Permiten modificar el comportamiento en tiempo de ejecución.</li>
+                <li><strong>Flexibles:</strong> Usados en desarrollo web, automatización y más.</li>
+                <li><strong>Automatización:</strong> Permiten automatizar tareas repetitivas, como el manejo de
+                    archivos, la gestión de bases de datos o la interacción con sistemas operativos.</li>
+                <li><strong>Integración:</strong> Pueden integrarse fácilmente con otras aplicaciones y sistemas,
+                    permitiendo la creación de soluciones complejas.</li>
+            </ul>
+        </section>
+        <!--Definiciones Article-->
+        <article class="definiciones">
+            <h3>Ejemplos de Lenguajes Scripting</h3>
+            <h4>JavaScript:</h4>
+            <p>Es el lenguaje de scripting más popular para el desarrollo web, utilizado tanto en el cliente
+                (navegadores) como en el servidor (Node.js).</p>
+            <h4>Python:</h4>
+            <p>Un lenguaje versátil con amplia aplicación en ciencia de datos, aprendizaje automático, desarrollo
+                web y scripting en general.</p>
+            <h4>PHP:</h4>
+            <p>Un lenguaje de script del lado del servidor muy utilizado para el desarrollo web.</p>
+            <h4>Ruby:</h4>
+            <p>Conocido por su sintaxis elegante y su uso en desarrollo web (especialmente con frameworks como Ruby
+                on Rails) y automatización de tareas.</p>
+            <h4>Perl:</h4>
+            <p>Un lenguaje versátil con una larga historia en scripting de sistemas y procesamiento de texto.</p>
+            <h4>PowerShell:</h4>
+            <p>Un lenguaje de scripting de Microsoft, especialmente útil para la administración de sistemas Windows.
+            </p>
+            <h3>Ventajas de usar lenguajes de scripting:</h3>
+            <ul>
+                <li><strong>Desarrollo rápido:</strong> La facilidad de uso y la naturaleza interpretada de los
+                    lenguajes de scripting permiten un desarrollo más rápido en comparación con lenguajes
+                    compilados.</li>
+                <li><strong>Prototipado rápido:</strong> Son ideales para crear prototipos de aplicaciones o
+                    soluciones, ya que se pueden probar y modificar rápidamente.</li>
+                <li><strong>Adaptabilidad</strong> La capacidad de interactuar con otras aplicaciones y sistemas
+                    hace que los lenguajes de scripting sean muy adaptables a diferentes entornos y necesidades.
+                </li>
+                <li><strong>Bajo costo:</strong> Muchos lenguajes de scripting son de código abierto y gratuitos, lo
+                    que reduce los costos de desarrollo.</li>
+            </ul>
+            <h3>Desventajas de usar lenguajes de scripting:</h3>
+            <ul>
+                <li><strong>Rendimiento:</strong> En general, los lenguajes de scripting suelen ser menos eficientes
+                    que los lenguajes compilados, especialmente en tareas que requieren un alto rendimiento
+                    computacional.</li>
+                <li><strong>Seguridad:</strong> Debido a su naturaleza interpretada, pueden ser más vulnerables a
+                    ciertos tipos de ataques si no se implementan correctamente las medidas de seguridad.</li>
+                <li><strong>Complejidad en grandes proyectos:</strong> En proyectos complejos y a gran escala, la
+                    depuración y el mantenimiento pueden ser más difíciles que con lenguajes compilados.</li>
+            </ul>
+        </article>
+        <!--Definiciones Section-->
+        <section class="definiciones">
+            <h2>PHP: Definición, Características y Comandos</h2>
+            <p>PHP (acrónimo de Preprocesador de Hipertexto) es un lenguaje de programación de código abierto,
+                especialmente diseñado para el desarrollo web del lado del servidor. Se utiliza para crear sitios
+                web dinámicos, aplicaciones web, y sistemas de gestión de contenido (CMS) como WordPress, Joomla y
+                Drupal.</p>
+            <h3>Características Principales:</h3>
+            <ul>
+                <li><strong>Open Source:</strong> Gratuito y con gran comunidad.</li>
+                <li><strong>Integración con HTML:</strong> Se incrusta directamente en código HTML.</li>
+                <li><strong>Soporte para múltiples bases de datos:</strong> MySQL, PostgreSQL, SQLite.</li>
+                <li><strong>Amplia comunidad y recursos:</strong>Existe una gran comunidad de desarrolladores PHP,
+                    lo que significa una gran cantidad de recursos, bibliotecas y frameworks disponibles.</li>
+                <li><strong>Versatilidad:</strong> PHP puede utilizarse en una variedad de proyectos web, desde
+                    sitios web estáticos y dinámicos hasta tiendas en línea y redes sociales.</li>
+                <li><strong>Compatibilidad con diversos servidores web:</strong>PHP es compatible con la mayoría de
+                    los servidores web populares, como Apache, Nginx e IIS.</li>
+                <li><strong>Código abierto:</strong> La naturaleza de código abierto de PHP permite que sea
+                    utilizado y modificado libremente, fomentando la innovación y la colaboración entre la
+                    comunidad.</li>
+            </ul>
+            <h3>Comandos Básicos:</h3>
+            <ul>
+                <li><strong>Comentarios:</strong>
+                    <ul>
+                        <li>// Comentario en una sola línea.</li>
+                        <li>`/* Comentario en</li>
+                        <li>Varias líneas */`</li>
+                    </ul>
+                </li>
+                <li><strong>Variables:</strong>
+                    <ul>
+                        <li>$variable = valor;.</li>
+                    </ul>
+                <li><strong>Arreglos (Arrays):</strong>
+                    <ul>
+                        <li>$matriz[4] = 55;</li>
+                        <li>$matriz['indice'] = valor;</li>
+                    </ul>
+                </li>
+                <li><strong>Estructuras de Control:</strong>
+                    <ul>
+                        <li>if...else: Permite ejecutar bloques de código dependiendo de una condición</li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="example">
+                <h3>Código</h3>
+                <pre>
+            if (condición) {
+          // Código a ejecutar si la condición es verdadera
+        } else {
+          // Código a ejecutar si la condición es falsa
+        }
+        </pre>
+            </div>
+            <ul>
+                <li>while: Repite un bloque de código mientras se cumpla una condición.</li>
+            </ul>
+            <div class="example">
+                <h3>Código</h3>
+                <pre>
+            while (condición) {
+          // Código a ejecutar
+        }
+        </pre>
+            </div>
+            <ul>
+                <li>for: Ejecuta un bloque de código un número específico de veces.</li>
+            </ul>
+            <div class="example">
+                <h3>Código</h3>
+                <pre>
+            for (inicialización; condición; incremento) {
+          // Código a ejecutar
+        } 
+        </pre>
+            </div>
+            <ul>
+                <li>foreach: Itera sobre elementos de un array.</li>
+            </ul>
+            <div class="example">
+                <h3>Código</h3>
+                <pre>
+            foreach ($array as $valor) {
+          // Código a ejecutar
+        }
+        </pre>
+            </div>
+            <ul>
+                <li><strong>Funciones para mostrar datos:</strong>
+                    <ul>
+                        <li>echo "Texto a mostrar";</li>
+                        <li>print "Texto a mostrar";</li>
+                    </ul>
+                </li>
+                <li><strong>Operadores:</strong>
+                    <ul>
+                        <li><strong>Aritméticos:</strong> +, -, *, /, %(módulo).</li>
+                        <li><strong>Comparación:</strong> ==, !=, <,>, <=,>=. </li>
+                        <li><strong>Asignación:</strong> =, +=, -=, *=, /=, %=. </li>
+                        <li><strong>Lógicos:</strong> && (AND), || (OR), ! (NOT). </li>
+                    </ul>
+                </li>
+                <li><strong>Concatenación de cadenas:</strong>Se utiliza el punto (.) para concatenar cadenas.</li>
+            </ul>
+            <div class="example">
+                <h3>Código</h3>
+                <pre>
+           $cadena = "Hola" . " " . "mundo"; // $cadena contendrá "Hola mundo" 
+        </pre>
+            </div>
+            <h3>Funciones de cadena:</h3>
+            <ul>
+                <li>strlen($cadena): Devuelve la longitud de la cadena. </li>
+                <li>substr($cadena, inicio, longitud): Extrae una subcadena.</li>
+                <li>strpos($cadena, búsqueda): Encuentra la posición de una subcadena.</li>
+                <li>str_replace($cadena1, $cadena2, $texto): Reemplaza una cadena por otra.</li>
+            </ul>
+            <h3>Otras Funciones útiles:</h3>
+            <ul>
+                <li>date("formato"): Muestra la fecha y hora actual.</li>
+                <li>empty($variable): Verifica si una variable está vacía.</li>
+                <li>isset($variable): Verifica si una variable ha sido definida.</li>
+                <li>unset($variable): Elimina una variable.</li>
+        </section>
+        <!--Definiciones Section-->
+        <section class="definiciones">
+            <h2>Interconexión contra bases de datos por medio de PHP</h2>
+            <p>La conexión entre PHP y bases de datos, como MySQL, se logra mediante funciones o clases que permiten
+                establecer, manipular y cerrar la comunicación entre ambos. PHP ofrece dos métodos principales para
+                lograr esta conexión: MySQLi y PDO (Data Objects).</p>
+            <h3>Conexión a MySQL</h3>
+            <h4>1. Conexión:</h4>
+            <p>Se utiliza la función <strong>mysqli_connect()</strong> para establecer la conexión al servidor
+                MySQL, pasando como argumentos el nombre de host, nombre de usuario, contraseña y nombre de la base
+                de datos.</p>
+            <h4>2. Verificación de la conexión:</h4>
+            <p>Se debe comprobar si la conexión fue exitosa utilizando la función
+                <strong>mysqli_connect_error()</strong> para verificar si hubo errores durante el proceso.
+            </p>
+            <h4>3. Selección de la base de datos:</h4>
+            <p>En caso de que la conexión sea exitosa, se puede seleccionar la base de datos a utilizar con
+                mysqli_select_db().</p>
+            <h4>4. Ejecución de consultas:</h4>
+            <p>Se pueden ejecutar consultas SQL utilizando funciones como <strong>mysqli_query() o
+                    mysqli_prepare()</strong> seguido de <strong>mysqli_execute()</strong> para consultas
+                preparadas, las cuales son recomendadas para evitar inyecciones SQL.</p>
+            <h4>5. Cierre de la conexión:</h4>
+            <p>Es importante cerrar la conexión a la base de datos cuando ya no sea necesaria para liberar recursos
+                utilizando mysqli_close().</p>
+            <div class="example">
+                <h2>Ejemplo de conexión con MySQLi (en modo procedural):</h2>
+                <h3>Código</h3>
+                <pre>
+                       <code>&lt;?php
+                        $servername = "localhost";
+                        $username = "username";
+                        $password = "password";
+                        $dbname = "database_name";
+
+                        // Crear conexión
+                        $conn = mysqli_connect($servername, $username, $password, $dbname);
+
+                        // Verificar conexión
+                        if (!$conn) {
+                          die("Conexión fallida: " . mysqli_connect_error());
+                        }
+
+                        echo "Conexión exitosa";
+
+                        // Cerrar conexión
+                        mysqli_close($conn);
+                        ?&gt;</code>
+                    </pre>
+            </div>
+        </section>
+        <!--Definiciones Article-->
+        <article class="definiciones">
+            <h3>Conexión utilizando PDO:</h3>
+            <h4>1. Creación de la instancia PDO:</h4>
+            <p>Se crea un objeto PDO pasando la cadena de conexión (DSN), nombre de usuario y contraseña.</p>
+            <h4>2. Ejecución de consultas:</h4>
+            <p>Se utilizan métodos como <strong>query() o prepare()</strong> seguido de <strong>execute()</strong>
+                para ejecutar consultas SQL.</p>
+            <h4>3. Manejo de errores:</h4>
+            <p>PDO ofrece un sistema de manejo de errores basado en excepciones, lo que permite detectar y tratar
+                errores de manera más elegante.</p>
+            <div class="example">
+                <h2>Ejemplo de conexión con PDO:</h2>
+                <h3>Código</h3>
+                <pre>
+                        <?php
+                        $host = 'localhost';
+                        $dbname = 'database_name';
+                        $username = 'username';
+                        $password = 'password';
+
+                        try {
+                          $conn = new PDO("mysql:host=$host;dbname=$dbname", $username, $password);
+                          // set the PDO error mode to exception
+                          $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+                          echo "Conexión exitosa";
+                        
+                          // Ejemplo de consulta
+                          $stmt = $conn->prepare("SELECT * FROM usuarios");
+                          $stmt->execute();
+                          $result = $stmt->fetchAll();
+                        
+                          // Manejo de resultados
+                          foreach ($result as $row) {
+                            echo "ID: " . $row['id'] . ", Nombre: " . $row['nombre'] . "<code>&lt;br&gt;</code>";
+                          }
+                      
+                        } catch(PDOException $e) {
+                          echo "Conexión fallida: " . $e->getMessage();
+                        }
+
+                        $conn = null; // Cierra la conexión
+                        ?>
+                    </pre>
+            </div>
+            <h2>Recomendaciones:</h2>
+            <h4>Seguridad:</h4>
+            <p>Siempre es crucial utilizar consultas preparadas o utilizar parámetros para evitar vulnerabilidades
+                de inyección SQL.</p>
+            <h4>Manejo de errores:</h4>
+            <p>Implementar un buen manejo de errores para detectar y solucionar problemas en la conexión y ejecución
+                de consultas. </p>
+            <h4>Cerrar conexiones:</h4>
+            <p>Asegurarse de cerrar las conexiones a la base de datos cuando ya no sean necesarias.</p>
+            <h4>Considerar PDO:</h4>
+            <p>PDO ofrece una capa de abstracción que puede ser beneficiosa si se planea trabajar con diferentes
+                bases de datos en el futuro.</p>
+        </article>
+        <!--Definiciones Section-->
+        <section class="definiciones">
+            <h2>¿Qué es JavaScript?</h2>
+            <p>JavaScript fue introducido en 1995 como una forma de agregar programas a
+                páginas web en el navegador Netscape Navigator. Desde entonces, el lenguaje
+                ha sido adoptado por todos los demás navegadores web gráficos principales.
+                Ha hecho posibles aplicaciones web modernas, es decir, aplicaciones con las
+                que puedes interactuar directamente sin tener que recargar la página para cada
+                acción. JavaScript también se utiliza en sitios web más tradicionales para
+                proporcionar distintas formas de interactividad e ingenio.</p><br>
+            <p>Es importante tener en cuenta que JavaScript casi no tiene nada que ver con
+                el lenguaje de programación llamado Java. El nombre similar fue inspirado por
+                consideraciones de marketing en lugar de un buen juicio. Cuando se estaba
+                introduciendo JavaScript, el lenguaje Java se estaba comercializando mucho y
+                ganaba popularidad. Alguien pensó que era una buena idea intentar aprovechar
+                este éxito. Ahora estamos atrapados con el nombre.</p><br>
+            <p>Después de su adopción fuera de Netscape, se escribió un documento estándar
+                para describir la forma en que debería funcionar el lenguaje JavaScript para
+                que las diversas piezas de software que afirmaban soportar JavaScript pudieran
+                asegurarse de que realmente proporcionaban el mismo lenguaje. Esto se llama
+                el estándar ECMAScript, según la organización Ecma International que llevó a
+                cabo la estandarización. En la práctica, los términos ECMAScript y JavaScript
+                se pueden usar indistintamente, son dos nombres para el mismo lenguaje.</p><br>
+            <p>Hay quienes dirán cosas terribles sobre JavaScript. Muchas de esas cosas
+                son ciertas. Cuando me pidieron que escribiera algo en JavaScript por primera
+                vez, rápidamente llegué a detestarlo. Aceptaba casi cualquier cosa que escribía
+                pero lo interpretaba de una manera completamente diferente a lo que yo quería
+                decir. Esto tenía mucho que ver con el hecho de que no tenía ni idea de lo que
+                estaba haciendo, por supuesto, pero hay un problema real aquí: JavaScript es
+                ridículamente liberal en lo que permite. La idea detrás de este diseño era que
+                haría la programación en JavaScript más fácil para principiantes. En realidad,
+                esto hace que encontrar problemas en tus programas sea más difícil porque el
+                sistema no te los señalará.</p><br>
+            <p>Esta flexibilidad también tiene sus ventajas. Deja espacio para técnicas imposibles
+                en lenguajes más rígidos y permite un estilo de programación agradable
+                e informal. Después de aprender el lenguaje adecuadamente y trabajar con él
+                durante un tiempo, ha llegado a realmente gustarme JavaScript.</p><br>
+            <p>Ha habido varias versiones de JavaScript. La versión ECMAScript 3 fue la
+                versión ampliamente soportada durante el ascenso al dominio de JavaScript,
+                aproximadamente entre 2000 y 2010. Durante este tiempo, se estaba trabajando
+                en una versión ambiciosa 4, la cual planeaba una serie de mejoras y extensiones
+                radicales al lenguaje. Cambiar un lenguaje vivo y ampliamente utilizado de
+                esa manera resultó ser políticamente difícil, y el trabajo en la versión 4 fue
+                abandonado en 2008. Una versión 5, mucho menos ambiciosa, que solo realizaba
+                algunas mejoras no controversiales, salió en 2009. En 2015, salió la versión 6,
+                una actualización importante que incluía algunas de las ideas previstas para la
+                versión 4. Desde entonces, hemos tenido nuevas actualizaciones pequeñas cada
+                año.</p><br>
+            <p>El hecho de que JavaScript esté evolucionando significa que los navegadores
+                tienen que mantenerse constantemente al día. Si estás usando un navegador
+                más antiguo, es posible que no admita todas las funciones. Los diseñadores
+                del lenguaje se aseguran de no realizar cambios que puedan romper programas
+                existentes, por lo que los nuevos navegadores aún pueden ejecutar programas
+                antiguos. En este libro, estoy utilizando la versión 2023 de JavaScript.</p><br>
+            <p>Los navegadores web no son las únicas plataformas en las que se utiliza
+                JavaScript. Algunas bases de datos, como MongoDB y CouchDB, utilizan
+                JavaScript como su lenguaje de secuencias de comandos y consulta. Varias
+                plataformas para programación de escritorio y servidores, especialmente el
+                proyecto Node.js (el tema del Capítulo 20), proporcionan un entorno para programar
+                en JavaScript fuera del navegador.</p><br>
+        </section>
+        <!--Definiciones Article-->
+        <article class="definiciones">
+            <h2>Las capas de JavaScript:</h2>
+            <p>Descubrir qué tecnología se encarga de cada función es increíblemente útil para depurar y ampliar tus
+                conocimientos. Así que, sin más preámbulos, ¡les presento las capas de JavaScript!</p>
+            <h3>Javascript... ¿o es ECMAScript? ¿ES6? ¿Qué pasa?</h3>
+            <p>Javascript es tu lenguaje base. Sin embargo, se basa en ECMAScript, un estándar para lenguajes de
+                script. ECMAScript tiene versiones, al igual que los lenguajes de programación. Es importante
+                comprender qué sucede cuando cambia la especificación de ECMAScript.</p><br>
+            <p>En cierto modo, ECMAScript te indica lo que Javascript puede hacer. Lo que realmente hace depende del
+                motor de Javascript que lo interpreta. Los motores de Javascript existen en los navegadores. Los
+                navegadores deben ser compatibles con el estándar para que puedas usar las nuevas funciones.</p><br>
+            <p>En la actualidad, la versión de ECMAScript con amplio soporte es ES6. ES6 marcó cambios importantes
+                en el estándar, introduciendo conceptos como <strong> let y const </strong>.</p><br>
+            <div class="example">
+                <pre>
+                    character.map(function([first,last]){
+                        return first + last
+                    });
+                </pre>
+            </div>
+            <p>La asignación de desestructuración es una de las cosas introducidas en ES6. Comprender el lugar de
+                ECMAScript en el ecosistema de Javascript es especialmente útil si desea utilizar funciones
+                recientemente introducidas.</p>
+            <h3>Node -v es mi versión de Javascript, ¿no?</h3>
+            <p>Uno de los aspectos más confusos del desarrollo front-end tiene que ver con Node. Al desarrollar
+                localmente, es probable que tengas una versión de Node a la que apunta tu ordenador. Node, en
+                realidad, incluye dos elementos diferentes: el entorno de ejecución de Node.js y el gestor de
+                paquetes npm. Por lo tanto, es posible que uses uno, ambos o ninguno.</p><br>
+            <p>Puedes usar npm para instalar dependencias externas del proyecto. Esto no significa necesariamente
+                que estés usando el entorno de ejecución de Node.js.</p><br>
+            <p>Como se mencionó anteriormente, el navegador interpreta Javascript. El entorno de ejecución de
+                Node.js combina un intérprete y un entorno que permite usar Javascript como lenguaje de programación
+                de propósito general, es decir, fuera del navegador. De hecho, se basa en el intérprete de
+                Javascript que usa Chrome. Sin embargo, esto significa que, si se crea una aplicación React, el
+                entorno de ejecución de Node.js no tiene ningún efecto. Lo que realmente interesa es cómo los
+                diferentes navegadores interpretan el código.</p><br>
+            <h3>JSX</h3>
+            <p>es una extensión de sintaxis de JavaScript que permite escribir código similar a HTML dentro de
+                archivos JavaScript. Se utiliza principalmente con React para describir la estructura de la interfaz
+                de usuario de manera más legible y concisa en comparación con la creación directa de elementos DOM.
+            </p><br>
+            <p>Existen capas en la interpretación del código y las características compatibles. Sin embargo, esta es
+                solo una de las maneras en que se puede influir en la sintaxis del código. Una de las complejidades
+                del Javascript moderno reside en el uso de frameworks centrales. React es un framework
+                particularmente popular. En React, se puede usar JSX. JSX es una sintaxis de Javascript que permite
+                usar etiquetas HTML directamente en los componentes de React. Esto significa que se utiliza una
+                combinación del lenguaje Javascript y el marcado que se espera ver en un archivo HTML.</p>
+            <div class="example">
+                <pre>
+                    const IndexPage=() =>(
+                        <code>&lt;Layout&gt;</code>
+                        <code>&lt;div&gt;</code>Your code is going to go here<code>&lt;/div&gt;</code>
+                        <code>&lt;/Layout&gt;</code>
+                    )
+                </pre>
+            </div>
+            <p>JSX tiene reglas y características sintácticas diferentes a las del lenguaje Javascript. Las
+                expectativas sobre paréntesis y corchetes en el ámbito de las funciones pueden resultar
+                desconocidas. Reconocer que esta es una regla que JSX aplica te ayudará a recordar por qué choca con
+                tus conocimientos de Javascript.</p>
+            <h3>Marcos</h3>
+            <p>Otra capa de tu Javascript son las funciones disponibles específicamente para el framework que
+                utilizas. Por ejemplo, en React puedes encargarte del paso de props. Los props son un concepto del
+                framework.</p>
+            <div class="example">
+                <pre>
+                    function Introduction (props){
+                        return <code>&lt;h1&gt;</code>Welcome, {props.name}<code>&lt;/h1&gt;</code>
+                    }
+                </pre>
+            </div>
+            <h3>¡Marcos... sobre marcos?!?!</h3>
+            <p>se refiere a frameworks o marcos de trabajo (frameworks) de JavaScript. Estos marcos son colecciones
+                de código preescrito que proporcionan una estructura para el desarrollo de aplicaciones web,
+                facilitando tareas comunes y promoviendo buenas prácticas. Existen frameworks tanto para el lado del
+                cliente (front-end) como para el lado del servidor (back-end).</p>
+            <p>Una de las complejidades del Javascript moderno es que se utilizan frameworks centrales... ¿te suena?
+                Eso significa que existen frameworks, como Gatsby, basados ​​en React. Comprender qué hace Gatsby en
+                comparación con las características de React puede ser un desafío. Si bien es poco probable que esto
+                afecte la sintaxis, sí afectará el comportamiento en diversas situaciones. Por ejemplo, Gatsby pasa
+                el resultado de una consulta GraphQL directamente a las propiedades de tu componente. Intenta hacer
+                esto en React y te preguntarás dónde te equivocaste.</p>
+            <p>Escribir una aplicación Javascript puede ser increíblemente fácil de configurar con todas las
+                herramientas disponibles. Sin embargo, al adentrarse en funciones más sofisticadas y profundizar en
+                el código, es fácil perderse. Saber qué capa de la pila causa problemas o puede ofrecer una solución
+                más sencilla es increíblemente útil</p>
+            <h3>Visión General</h3>
+            <ul>
+                <li><strong>Frontend (Cliente):</strong>
+                    <ul>
+                        <li>Manipulación del DOM.</li>
+                        <li>Eventos (clics, formularios).</li>
+                        <li>Frameworks como React, Angular, Vue.</li>
+                    </ul>
+                </li>
+                <li><strong>Backend (Node.js):</strong>
+                    <ul>
+                        <li>Manejo de servidores.</li>
+                        <li>Conexión a bases de datos.</li>
+                    </ul>
+                </li>
+            </ul>
+        </article>
+        <!--Definiciones Article-->
+        <article class="definiciones">
+            <h2>Propiedades de JS</h2>
+            <p>En JavaScript, las propiedades son pares clave-valor que definen las características de un objeto.
+                Las claves (o nombres) son cadenas o símbolos, y los valores pueden ser de cualquier tipo de dato,
+                incluyendo funciones, cadenas, matrices, booleanos o incluso otros objetos. Las propiedades se
+                utilizan para representar los atributos y el comportamiento de un objeto.</p><br>
+            <h3>Tipos de Propiedades:</h3>
+            <ul>
+                <li><strong>Propiedades de Datos:</strong>Estas propiedades contienen un valor directamente.</li>
+                <li><strong>Propiedades de Acceso (Getters y Setters):</strong>Estas propiedades definen funciones
+                    que se ejecutan cuando se accede o se modifica el valor de la propiedad.</li>
+            </ul>
+            <h3>Acceso a Propiedades:</h3>
+            <p>Se puede acceder a las propiedades de un objeto usando la notación de punto o la notación de
+                corchetes.</p><br>
+            <ul>
+                <li><strong>Notación de punto:</strong>objeto.propiedad</li>
+                <li><strong>Notación de corchetes:</strong>objeto["propiedad"]</li>
+            </ul>
+            <div class="example">
+                <pre>
+                       let persona = {
+                        nombre: "Juan",
+                        edad: 30,
+                        saludar: function() {
+                            console.log("Hola, mi nombre es " + this.nombre);
+                            }
+                        };
+
+                        console.log(persona.nombre); // Salida: Juan
+                        persona.saludar(); // Salida: Hola, mi nombre es Juan 
+                    </pre>
+            </div>
+            <h3>Enumerabilidad y Posesión:</h3>
+            <ul>
+                <li>Las propiedades pueden ser enumerables o no enumerables.</li>
+                <li>Las propiedades enumerables se muestran en bucles for...in a menos que su clave sea un símbolo.
+                </li>
+                <li>La posesión de una propiedad indica si pertenece directamente al objeto o a su cadena prototipo.
+                </li>
+            </ul>
+            <p>En resumen, las propiedades son la base de la organización de los objetos en JavaScript, permitiendo
+                definir sus características y comportamientos.</p>
+        </article>
+        <!--Definiciones Article-->
+        <article class="definiciones">
+            <h2>Comandos Básicos:</h2>
+            <p>En JavaScript, algunos comandos básicos incluyen declaraciones para variables (var, let, const),
+                operadores para asignar valores (=) y realizar operaciones matemáticas (+, -, *, /), así como
+                operadores de comparación (===, ==). También son importantes las estructuras de control como if-else
+                y for, y las funciones para organizar el código.</p>
+            <h3>Declaración de variables:</h3>
+            <ul>
+                <li><strong>var:</strong> Declara una variable, con alcance a la función en la que se define.</li>
+                <li><strong>let: </strong> Declara una variable, con alcance al bloque en el que se define.</li>
+                <li><strong>const:</strong> Declara una constante, con alcance al bloque en el que se define, y cuyo
+                    valor no puede ser reasignado.</li>
+            </ul>
+            <h3>Operadores:</h3>
+            <ul>
+                <li><strong>=:</strong>Operador de asignación, asigna un valor a una variable.</li>
+                <li><strong>+:</strong>Suma (o concatena cadenas).</li>
+                <li><strong>-:</strong>Resta.</li>
+                <li><strong>*:</strong>Multiplicación.</li>
+                <li><strong>/:</strong>División.</li>
+                <li><strong>===:</strong>Igualdad estricta (mismo valor y tipo).</li>
+                <li><strong>==:</strong>Igualdad (puede realizar conversiones de tipo).</li>
+            </ul>
+            <h3>Estructuras de control:</h3>
+            <ul>
+                <li>if (condición) { ... } else { ... }: Ejecuta un bloque de código si la condición es verdadera, y
+                    otro bloque si es falsa.</li>
+                <li>for (inicialización; condición; actualización) { ... }: Repite un bloque de código mientras la
+                    condición sea verdadera.</li>
+            </ul>
+            <h3>Funciones:</h3>
+            <ul>
+                <li>function nombreFuncion(argumentos) { ... }: Define una función que puede ser llamada
+                    posteriormente.</li>
+            </ul>
+            <h3>Otros comandos útiles:</h3>
+            <ul>
+                <li>console.log(mensaje): Imprime un mensaje en la consola del navegador.</li>
+                <li>document.write(contenido): Escribe contenido en el documento HTML.</li>
+                <li>alert(mensaje): Muestra un mensaje en una ventana emergente.</li>
+                <li>prompt(mensaje, valor_predeterminado): Muestra un cuadro de diálogo para que el usuario ingrese
+                    un valor.</li>
+                <li>document.getElementById(id): Obtiene un elemento del DOM por su ID.</li>
+                <li>addEventListener(evento, funcion): Agrega un evento a un elemento.</li>
+            </ul>
+            <p>Estos son solo algunos de los comandos básicos de JavaScript. A medida que te adentres en el
+                lenguaje, descubrirás muchas más funciones y estructuras para manipular el DOM, trabajar con
+                eventos, realizar peticiones a servidores, y mucho más.</p>
+            <div class="example">
+                <h3>En Código</h3>
+                <pre>
+                   // Variables 
+                   let nombre = "Carlos"; 
+                   const PI = 3.1416; 
+                   // Funciones 
+                   function sumar(a, b) { 
+                    return a + b; 
+                } 
+                   // Eventos 
+                   document.getElementById("boton").addEventListener("click", function() { 
+                    alert("Botón presionado"); 
+                }); 
+                // AJAX (Fetch API) 
+                fetch('https://api.ejemplo.com/data') 
+                .then(response => response.json()) 
+                .then(data => console.log(data)); 
+                </pre>
+            </div>
+        </article>
+        <!--Definiciones Article-->
+        <article class="definiciones">
+            <h2>Conexión a Base de Datos por medio del Agente de Conexión Java</h2>
+            <p>Para conectarse a una base de datos desde Java, se utiliza JDBC (Java Database Connectivity). Este
+                API permite a las aplicaciones Java interactuar con bases de datos relacionales usando SQL. Los
+                pasos generales incluyen cargar el driver JDBC, establecer la conexión, ejecutar consultas y cerrar
+                la conexión.</p>
+            <h3>Pasos para la conexión:</h3>
+            <h4>1. Cargar el driver:</h4>
+            <p>Se carga el driver JDBC correspondiente a la base de datos específica (por ejemplo, MySQL,
+                PostgreSQL, etc.).</p>
+            <h4>2. Establecer la conexión:</h4>
+            <p>Se utiliza DriverManager.getConnection() para crear un objeto Connection que representa la conexión a
+                la base de datos.</p>
+            <h4>3. Crear sentencias:</h4>
+            <p>Se crean objetos Statement o PreparedStatement para ejecutar consultas SQL.</p>
+            <h4>4. Ejecutar consultas:</h4>
+            <p>Se utilizan los métodos de Statement para ejecutar consultas y recuperar resultados.</p>
+            <h4>5. Cerrar la conexión:</h4>
+            <p>Es importante cerrar la conexión y liberar los recursos cuando ya no se necesiten.</p>
+            <div class="example">
+                <h3>Ejemplo de código:</h3>
+                <pre>
+                        import java.sql.*; 
+                        
+                        public class ConexionBD { 
+                            public static void main(String[] args) { 
+                                String url = "jdbc:mysql://localhost:3306/mi_bd"; 
+                                String user = "root"; 
+                                String password = ""; 
+                                
+                                try { 
+                                    // 1. Establecer conexión 
+                                    Connection conexion = DriverManager.getConnection(url, user, password);
+                                    
+                                    // 2. Crear consulta 
+                                    Statement stmt = conexion.createStatement(); 
+                                    ResultSet rs = stmt.executeQuery("SELECT * FROM usuarios"); 
+                                    
+                                    // 3. Procesar resultados 
+                                    while (rs.next()) { 
+                                        System.out.println("Nombre: " + rs.getString("nombre")); } 
+                                        
+                                    // 4. Cerrar conexión 
+                                    conexion.close(); 
+                                } catch (SQLException e) { 
+                                    System.out.println("Error: " + e.getMessage()); 
+                                } 
+                            } 
+                        }
+                    </pre>
+            </div>
+            <h3>Interfaces,clases y componentes JDBC</h3>
+            <p>La API JDBC se compone de una serie de interfaces y clases que representan una conexión a la base de
+                datos, proporcionan facilidades para enviar consultas SQL a una base de datos y ayudan a los
+                desarrolladores de Java a procesar los resultados de las interacciones de bases de datos
+                relacionales.</p>
+        </article>
+        <!--Definiciones Section-->
+        <section class="definiciones">
+            <h2>Conclusión Ampliada: Lenguajes de Script y su Integración con Bases de Datos</h2>
+            <p>El estudio de los lenguajes de script, en particular PHP y JavaScript, junto con su interacción con
+                sistemas de gestión de bases de datos como MySQL y tecnologías de conexión como JDBC, revela su
+                papel fundamental en el desarrollo de aplicaciones web modernas. Estos lenguajes no solo han
+                evolucionado para satisfacer las demandas de la web dinámica, sino que también han establecido
+                estándares de interoperabilidad, eficiencia y seguridad que son críticos en la era digital actual.
+            </p>
+            <h4>Impacto de PHP en el Desarrollo Backend</h4>
+            <p>PHP ha demostrado ser uno de los pilares del desarrollo web del lado del servidor. Su sintaxis
+                accesible, integración nativa con HTML y amplio soporte para bases de datos lo hacen ideal para
+                construir aplicaciones robustas y escalables. La conexión con MySQL mediante extensiones como mysqli
+                y PDO permite operaciones seguras y eficientes, desde consultas simples hasta transacciones
+                complejas. Además, frameworks como Laravel y Symfony han elevado las capacidades de PHP,
+                incorporando patrones de diseño avanzados como MVC (Modelo-Vista-Controlador) y ORM (Mapeo
+                Objeto-Relacional), que simplifican el manejo de datos y mejoran la mantenibilidad del código.</p>
+            <h4>JavaScript: Un Lenguaje Omnipresente</h4>
+            <p>JavaScript, inicialmente concebido para añadir interactividad a las páginas web, ha trascendido su
+                ámbito original gracias a tecnologías como Node.js, que permiten su ejecución en el servidor. Este
+                lenguaje unificado (frontend y backend) facilita el desarrollo de aplicaciones full-stack con un
+                solo lenguaje, reduciendo la complejidad y mejorando la coherencia del código.</p>
+            <ul>
+                <li><strong>En el frontend:</strong> JavaScript manipula el DOM, gestiona eventos y se integra con
+                    APIs modernas (Fetch, WebSockets), mientras que frameworks como React, Angular y Vue.js
+                    optimizan la construcción de interfaces dinámicas.</li>
+                <li><strong>En el backend,</strong>Node.js (con librerías como Express) permite crear servidores
+                    eficientes y no bloqueantes, capaces de manejar conexiones simultáneas con bases de datos
+                    mediante drivers como Mongoose (para MongoDB) o Sequelize (para SQL).</li>
+            </ul>
+            <h4>Conexión a Bases de Datos: JDBC y Más Allá</h4>
+            <p>La integración de Java con bases de datos mediante JDBC subraya la importancia de la
+                interoperabilidad en entornos empresariales. JDBC actúa como un puente estandarizado que permite a
+                las aplicaciones Java interactuar con múltiples motores de bases de datos (MySQL, PostgreSQL,
+                Oracle) de manera segura y portable. Además, tecnologías más recientes como Hibernate (un framework
+                ORM) abstraen las complejidades del SQL crudo, ofreciendo un enfoque orientado a objetos para
+                gestionar datos.</p>
+            <h3>Tendencias a Futuro de JavaScript</h3>
+            <p>Js se ha convertido en una fuente indispensable para comprender las tendencias y el panorama actual
+                del desarrollo Front-End y del ecosistema de herramientas JavaScript. Este informe, basado en una
+                encuesta a miles de desarrolladores de JavaScript en todo el mundo, ofrece información muy
+                interesante sobre las tecnologías más populares, las preferencias de los desarrolladores, las
+                tendencias salariales y mucho más. Y sobre todo ayuda a saber por dónde van los tiros en el mundo
+                del desarrollo Web en el medio plazo.</p>
+            <h3>El auge de TypeScript: implicaciones para el desarrollo Web</h3>
+            <p>El informe revela una tendencia innegable desde hace años pero ya consolidada: TypeScript es cada vez
+                más indispensable. La adopción de este superconjunto de JavaScript, que introduce tipado estático,
+                ha experimentado un enorme crecimiento en los últimos años, y los datos de la encuesta lo confirman.
+            </p>
+            <h3>Frameworks y herramientas: preferencias y satisfacción en el ecosistema JavaScript</h3>
+            <p>Otro de los apartados más interesantes de este informe suele ser el que se centra en ver la evolución
+                de las principales herramientas y las preferencias de los desarrolladores en cuanto a ellas.</p><br>
+            <p>Vamos a ver la popularidad, el uso y la satisfacción con algunas de las opciones más destacadas.
+                Entre ellas:</p>
+            <ul>
+                <li><strong>React:</strong> Continúa dominando el panorama de los frameworks front-end (aunque no es
+                    un framework, sino una biblioteca de UI). La encuesta revela que más del 80% de los
+                    desarrolladores lo utilizan, y casi la mitad de ellos se muestran positivos con respecto a la
+                    tecnología. Su popularidad se atribuye a su flexibilidad, rendimiento y gran ecosistema.</li>
+                <li><strong>Angular:</strong> Aunque su popularidad ha disminuido un poco en los últimos años entre
+                    los desarrolladores individuales (el efecto hype de React es muy alto aún), sigue siendo una
+                    opción relevante, utilizada por casi la mitad de los encuestados, aunque solo una cuarta parte
+                    tiene una percepción positiva. Su uso sigue siendo muy elevado sobre todo en las empresas, y en
+                    regiones del mundo concretas como en Alemania.</li>
+                <li><strong>Vue.js:</strong>Se consolida como una alternativa sólida a React, con más del 50% de los
+                    desarrolladores utilizándolo y más del 40% expresando una opinión positiva. Su curva de
+                    aprendizaje más suave y su enfoque intuitivo lo hacen atractivo para muchos.</li>
+                <li><strong>Svelte:</strong> Sigue siendo la eterna alternativa prometedora, destacando por su
+                    rendimiento y facilidad de uso, pero su adopción todavía es relativamente baja, seguramente por
+                    el peso de los otros frameworks, que llevan mucho más tiempo y tienen una comunidad mayor. Mucho
+                    interés, pero poca adopción en proyectos reales.</li>
+            </ul>
+            <div class="container-source">
+                <img src="/images/tendencias-a-futuro.png" alt="tendencias-a-futuro" class="source">
+            </div>
+        </section>
+    </main>
+    <!--Aside-->
+    <aside>
+        <form>
+            <div class="buscar">
+                <input class="buscar-input" type="text" id="search" name="search" placeholder="Buscar...">
+                <button class="buscar-button" type="submit">BUSCAR</button>
+            </div>
+            <h3>Sucribete a Nuestro boletín:</h3>
+            <div>
+                <input class="suscribete" type="email" name="sucribete" placeholder="Dirección de email*">
+            </div>
+            <p>Simplemente seras informado de los nuevos artículos que se publiquen. Puedes darte de baja cuando
+                desees. Gracias</p>
+            <div>
+                <button class="suscribete" type="submit">SUSBRIBETE</button>
+            </div>
+        </form>
+        <h3>Sobre el autor:</h3>
+        <p>Basado en la IV Edición del Libro JavaScript Eloquente de Marijin Haverbeke, este es un libro sobre cómo
+            instruir a computadoras. Las computadoras son tan comunes como los destornilladores hoy en día, pero son
+            bastante más complejas, y hacer que hagan lo que quieres no siempre es fácil.Si la tarea que tienes para
+            tu computadora es común, bien entendida, como mostrarte tu correo electrónico
+            o actuar como una calculadora, puedes abrir
+            la aplicación correspondiente y ponerte a trabajar. Pero para tareas únicas o
+            abiertas, a menudo no hay una aplicación adecuada.</p><br>
+        <p>Ahí es donde entra en juego la programación. Programar es el acto de construir
+            un programa—un conjunto de instrucciones precisas que le dicen a una
+            computadora qué hacer. Debido a que las computadoras son bestias tontas y
+            pedantes, programar es fundamentalmente tedioso y frustrante.</p><br>
+        <p>Por suerte, si puedes superar ese hecho—e incluso disfrutar del rigor de
+            pensar en términos que las máquinas tontas pueden manejar—programar puede
+            ser gratificante. Te permite hacer cosas en segundos que te tomarían una
+            eternidad a mano. Es una forma de hacer que tu herramienta informática haga
+            cosas que antes no podía hacer. Además, se convierte en un maravilloso juego
+            de resolución de acertijos y pensamiento abstracto. </p><br>
+        <h3>Artículos Recientes:</h3>
+        <ul>
+            <li><a href="unidad1.html">Introducción al Internet</a></li>
+            <li><a href="unidad2.html">Blog de Tecnologías Web</a></li>
+            <li><a href="unidad3.html">Enlaces, Listas, Formularios, Tablas y Marcos</a></li>
+        </ul>
+    </aside>
+</div>
+  
+  <!--Footer-->
+  <footer id="contact">
+    <div class="container-icons">
+      <ul class="social-icons">
+        <li class="icon-content">
+          <a href="https://www.linkedin.com/in/yaher-cardenas-carache-8b4479222?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            aria-label="LinkedIn" data-social="linkedin">
+            <div class="filled"></div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin"
+              viewBox="0 0 16 16" xml:space="preserve">
+              <path
+                d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                fill="currentColor"></path>
+            </svg>
+          </a>
+          <div class="tooltip">LinkedIn</div>
+        </li>
+        <li class="icon-content">
+          <a href="https://wa.me/584128429900" aria-label="Whatsapp" data-social="whatsapp">
+            <div class="filled"></div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-whatsapp"
+              viewBox="0 0 16 16" xml:space="preserve">
+              <path
+                d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"
+                fill="currentColor"></path>
+            </svg>
+          </a>
+          <div class="tooltip">Whatsapp</div>
+        </li>
+        <li class="icon-content">
+          <a href="https://www.instagram.com/yahercardenas?igsh=cTMxZmY1ZWJ3OWg=" aria-label="Instagram"
+            data-social="instagram">
+            <div class="filled"></div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram"
+              viewBox="0 0 16 16" xml:space="preserve">
+              <path
+                d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                fill="currentColor"></path>
+            </svg>
+          </a>
+          <div class="tooltip">Instagram</div>
+        </li>
+        <li class="icon-content">
+          <a href="https://youtube.com/" aria-label="Youtube" data-social="youtube">
+            <div class="filled"></div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-youtube"
+              viewBox="0 0 16 16" xml:space="preserve">
+              <path
+                d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+                fill="currentColor"></path>
+            </svg>
+          </a>
+          <div class="tooltip">Youtube</div>
+        </li>
+      </ul>
+    </div>
+    <div class="feet">
+      <p>&copy; 2025 YaherDev. All rights reserved | Creado por Yaher Juseh Cárdenas Carache</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

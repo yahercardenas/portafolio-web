@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enlaces, Listas, Formularios, Tablas y Marcos</title>
+    <!-- Link to fontawesome for inserting social media icons-->
+    <script src="https://kit.fontawesome.com/62ea397d3a.js" crossorigin="anonymous"></script>
+    <!-- Link icons tittle-->
+    <link rel="icon" href="/icons/formulario-de-firma.png" type="image/x-icon">
+    <!-- link to css file -->
+    <link rel="stylesheet" type="text/css" href="actividad3.css">
+</head>
+
+<body>
+    <!--Header-->
+    <header class="site-header inicio">
+        <div>
+            <h1 class="titulopagina">Enlaces, Listas, Formularios, Tablas y Marcos</h1>
+        </div>
+        <!--Navigation-->
+        <nav class="navbar">
+            <a href="#home" class="logo">YaherDev</a>
+            <ul class="nav-links">
+                <li><a href="/semantica/my-profile.html">Home</a></li>
+                <li><a href="/semantica/my-profile.html#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!--Container Div-->
+    <div class="container">
+        <!--Main-->
+        <main>
+            <!--Definiciones Section-->
+            <section class="definiciones">
+                <h2>La Etiqueta <code>&lt;a&gt;</code> y las URLs</h2>
+                <p>Conocida como la etiqueta de ancla, se utiliza para crear enlaces, ya sea a otras páginas web,
+                    archivos, ubicaciones dentro de la misma página, direcciones de correo electrónico u otras URLs. Es
+                    el elemento fundamental para la navegación en la web.</p>
+                <h3>Atributos Clave:</h3>
+                <ul>
+                    <li>href: Especifica la dirección destino (absoluta/relativa).</li>
+                    <li>target: Controla apertura (_blank, _self).</li>
+                    <li>rel: Define Relación.</li>
+                </ul>
+                <h3>Tipos de URLs</h3>
+                <ul>
+                    <li>Absolutas: https://ejemplo.com/ruta</li>
+                    <li>Relativas: ../carpeta/archivo.html</li>
+                </ul>
+                <li>Enlace de Google (Externo) Ejemplo: <a href="https://www.google.com" class="definiciones-a"
+                        target="_blank">https://www.google.com</a></li>
+                <li>Enlace Ancla: <a href="#ancla">href=#ancla</a></li>
+                <li>Enlace a una imagen externa: <a href="https://images.app.goo.gl/24gkEC9y7aq2XuHS9" target="_blank"
+                        class="definiciones-a">Chevrolet Camaro</a></li>
+                </ul>
+            </section>
+            <!--Definiciones Section-->
+            <section class="definiciones">
+                <h2>Listas Desordenadas y Ordenadas</h2>
+                <h3>Lista desordenada:</h3>
+                <p>Una lista desordenada (o lista con viñetas) se crea usando la etiqueta
+                    <code>&lt;ul&gt;</code>(unordered list) y cada elemento de la lista se define con la etiqueta
+                    <code>&lt;li&gt;</code> (list item) dentro de la etiqueta <code>&lt;ul&gt;</code>.
+                </p>
+                <div class="example">
+                    <strong>Ejemplo:</strong>
+                    <ul>
+                        <li>Item 1</li>
+                        <li>Item 2</li>
+                        <li>Item 3</li>
+                    </ul>
+                </div>
+                <h3>Lista ordenada:</h3>
+                <p>Una lista ordenada se crea usando las etiquetas <code>&lt;ol&gt;</code>, y cada elemento de la lista
+                    se define con la etiqueta <code>&lt;li&gt;</code>. La etiqueta <code>&lt;ol&gt;</code> indica al
+                    navegador que se trata de una lista ordenada, y por defecto, los elementos se numeran.</p>
+                <div class="example">
+                    <strong>Ejemplo:</strong>
+                    <ol>
+                        <li>Primer paso</li>
+                        <li>Segundo paso</li>
+                        <li>Tercer paso</li>
+                    </ol>
+                </div>
+            </section>
+            <!--Definiciones Section-->
+            <section class="definiciones">
+                <h2 id="ancla">Enlace de ancla:</h2>
+                <p>Permite la navegación dentro de una misma página.<br></p>
+                <p><b>Aquí está el destino del ancla.</b> Haz clic en el enlace anterior para ir a este punto.</p>
+            </section>
+            <!--Definiciones Section-->
+            <section class="definiciones">
+                <h2>Hipervínculos a Imágenes y Enlaces Internos y externos</h3>
+                    <p>Los hipervínculos, o enlaces, pueden apuntar a diferentes tipos de destinos: páginas web dentro
+                        del mismo sitio (internos) o páginas web de otros sitios (externos), e incluso a imágenes o
+                        archivos dentro del mismo sitio. Los hipervínculos a imágenes se crean envolviendo la etiqueta
+                        <code>&lt;img&gt;</code> dentro de la etiqueta <code>&lt;a&gt;</code>, mientras que los enlaces
+                        internos y externos se distinguen por la URL de destino.
+                    </p>
+                    <div class="example">
+                        <h3>Enlace a Imágenes</h3>
+                        <h3>En Código</h3>
+                        <code>&lt;a href="../images/tetris-mobile.jpg"&gt;Haz Clic Aqui y Veras la Imagen&lt;/a&gt;</code>
+                    </div>
+                    <div class="definiciones-a">
+                        <a href="../images/tetris-mobile.jpg">Haz Clic Aqui y Veras la Imagen</a>
+                    </div>
+                    <div class="example">
+                        <h3>Enlace Interno</h3>
+                        <h3><b>En Código</b></h3>
+                        <code>&lt;a href="/semantica/unidad1.html"&gt; La Internet&lt;/a&gt;</code>
+                    </div>
+                    <div class="definiciones-a">
+                        <a href="unidad1.html">Haz Clic Aqui y serás redirigido</a>
+                    </div>
+            </section>
+            <!--Definiciones Section-->
+            <section class="definiciones">
+                <h2>Características en Función del Texto (Alineación,Fuente,tamaño,color)</h2>
+                <h3>Algunas Propiedades Comunes en CSS3:</h3>
+                <ul>
+                    <li><strong>text-align:</strong> Define la alineación horizontal del texto dentro de su
+                        contenedor. Los valores comunes son <strong>left, right, center, y justify.</strong></li>
+                    <li><strong>text-decoration:</strong> Permite agregar decoraciones al texto, como subrayado,
+                        tachado, olineado. También se utiliza para controlar el color y grosor de la decoración.
+                    </li>
+                    <li><strong>text-indent:</strong> Establece la sangría en la primera línea de un bloque de
+                        texto.</li>
+                    <li><strong>text-transform:</strong>Controla las transformaciones de mayúsculas y minúsculas del
+                        texto, como convertir todo a mayúsculas <strong>(uppercase)</strong> o minúsculas
+                        <strong>(lowercase)</strong>.
+                    </li>
+                    <li><strong>white-space:</strong>Define cómo se manejan los espacios en blanco y los saltos de
+                        línea dentro del texto. Por ejemplo, <strong>pre</strong>preserva los espacios en blanco y
+                        saltos de línea tal como están escritos en el código.</li>
+                    <li><strong>word-spacing:</strong>Controla el espaciado entre palabras.</li>
+                    <li><strong>letter-spacing:</strong> Controla el espaciado entre letras.</li>
+                    <li><strong>line-height:</strong> Establece la altura de cada línea de texto, afectando el
+                        interlineado.</li>
+                    <li><strong>text-shadow:</strong> Aplica una sombra al texto.</li>
+                    <li><strong>color:</strong> Define el color del texto.</li>
+                    <li><strong>font-family:</strong> Especifica la familia de fuentes a utilizar.</li>
+                    <li><strong>font-size:</strong> Define el tamaño de la fuente.</li>
+                    <li><strong>font-style:</strong> Establece el estilo de la fuente (normal, itálica, etc.).</li>
+                </ul>
+                <div class="example-p">
+                    <h3>Pruebe Usted mismo este Ejemplo en CSS3:</h3>
+                    <pre>
+                        <style contenteditable style="display:block;">
+                        .example-p{
+                            text-align: left;
+                            font-family: Arial;
+                            font-size: 16px;
+                            color:lightgreen;
+                            line-height:30px;
+                        }                         
+                        </style>
+                    </pre>
+                    <div class="example-p">
+                        <p>Estas propiedades ofrecen un amplio rango de opciones para
+                            personalizar la apariencia del texto en una página web, mejorando la legibilidad y la
+                            estética del contenido.</p>
+                    </div>
+                </div>
+            </section>
+            <!--Definiciones Section-->
+            <section class="definiciones">
+                <h2>Uso de Elementos de un Formulario (Cajas de texto, opción check, list check, botones)</h2>
+                <p>Es una sección de una página web que permite a los usuarios ingresar datos. Estos datos pueden ser
+                    enviados a un servidor para su procesamiento o utilizados para interactuar con la interfaz de la
+                    página. Los formularios HTML constan de elementos interactivos como campos de texto, botones, menús
+                    desplegables, etc., y etiquetas que los describen.<br><b>Ejemplo:</b></p>
+                <div>
+                    <h3>Algunas Elementos Comunes en HTML5:</h3>
+                    <ol>
+                        <li><strong><code>&lt;form&gt;</code></strong>
+                            <ul>
+                                <li>Define el formulario HTML y encapsula todos los demás elementos del formulario.</li>
+                                <li>Tiene atributos como <strong>action</strong> (la URL donde se enviarán los datos) y
+                                    method (GET o POST) para especificar cómo se envían los datos.</li>
+                            </ul>
+                        </li>
+                        <li><strong><code>&lt;input&gt;</code></strong>
+                            <ul>
+                                <li>Elemento clave para la entrada de datos.</li>
+                                <li>Su tipo (definido por el atributo type) determina su función (texto, contraseña,
+                                    botón, casilla de verificación, etc.).</li>
+                                <li>Puede tener atributos como name, value, placeholder, required, entre otros.</li>
+                            </ul>
+                        </li>
+                        <li><strong><code>&lt;textarea&gt;</code></strong>
+                            <ul>
+                                <li>Define un área de texto multilínea para entrada de datos.</li>
+                            </ul>
+                        </li>
+                        <li><strong><code>&lt;select&gt;</code> y
+                                <code>&lt;option&gt;</code></strong>
+                            <ul>
+                                <li><strong>select</strong> Define una lista desplegable.</li>
+                                <li><strong>option</strong> Representa las opciones individuales dentro de la lista
+                                    desplegable.</li>
+                            </ul>
+                        </li>
+                        <li><strong><code>&lt;button&gt;</code></strong>
+                            <ul>
+                                <li>Crea un botón interactivo que puede ser usado para enviar el formulario o realizar
+                                    otras acciones.</li>
+                            </ul>
+                        </li>
+                        <li><strong><code>&lt;label&gt;</code></strong>
+                            <ul>
+                                <li>Define una etiqueta para un elemento de formulario, mejorando la accesibilidad.</li>
+                                <li>Se asocia a un elemento de formulario específico a través del atributo
+                                    <strong>for</strong>.
+                                </li>
+                            </ul>
+                        </li>
+                        <li><strong><code>&lt;fieldset&gt;</code> y
+                                <code>&lt;legend&gt;</code></strong>
+                            <ul>
+                                <li><strong>fieldset</strong> Agrupa elementos relacionados del formulario, como campos
+                                    de texto o botones de radio.</li>
+                                <li><strong>legend</strong> Proporciona un título para el grupo definido por el
+                                    <strong><code>&lt;fieldset&gt;</code></strong>.
+                                </li>
+                            </ul>
+                        </li>
+                    </ol>
+                    <p>Estos elementos, combinados, permiten la creación de formularios web funcionales y accesibles,
+                        facilitando la interacción del usuario con la aplicación.</p>
+                </div>
+                <div class="example">
+                    <h3>Lenguajes Manejados:</h3>
+                    <form>
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="name" required>
+                        <label for="apellido">Apellido:</label>
+                        <input type="text" id="apellido" name="surname" required>
+                        <label for="sexo">Sexo:</label>
+                        <select id="sexo" name="sexo" selected>
+                            <option value="masculino">Masculino</option>
+                            <option value="femenino">Femenino</option>
+                        </select>
+                        <label for="lenguajes">Lenguajes de Programación: </label>
+                        <label for="html">HTML</label>
+                        <input type="checkbox" id="html" name="lenguajes">
+                        <label for="css">CSS</label>
+                        <input type="checkbox" id="css" name="lenguajes">
+                        <label for="js">JS</label>
+                        <input type="checkbox" id="js" name="lenguajes">
+                        <label for="py">PYTHON</label>
+                        <input type="checkbox" id="py" name="lenguajes">
+                        <label for="sql">SQL</label>
+                        <input type="checkbox" id="sql" name="lenguajes">
+                        <label for="java">JAVA</label>
+                        <input type="checkbox" id="java" name="lenguajes">
+                        <label for="comentarios">Comentarios:</label>
+                        <textarea id="comentarios" name="comentarios"></textarea>
+                        <button type="submit">Enviar</button>
+                    </form>
+                </div>
+            </section>
+            <!--Definiciones Section-->
+            <section class="definiciones">
+                <h2>Agrupación de Elementos</h2>
+                <div>
+                    <ul>
+                        <li><strong><code>&lt;div&gt;</code></strong> Segmenta contenido temático.</li>
+                        <li><strong><code>&lt;fieldset&gt;</code></strong> Agrupa controles de formulario.</li>
+                        <li><strong><code>&lt;section&gt;</code></strong> Segmenta contenido temático.</li>
+                    </ul>
+                </div>
+            </section>
+            <!--Definiciones Section-->
+            <section class="definiciones">
+                <h2>Desactivación de Elementos</h2>
+                <p><strong>Atributo</strong> disabled:</p>
+                <div class="example">
+                    <h3>Ejemplo:</h3>
+                    <p>
+                        <code>&lt;input type="text" disabled&gt;</code><br>
+                        <code>&lt;button type="button" disabled>No disponible&gt;</code><code>&lt;/button&gt;</code><br>
+                    </p>
+                </div>
+            </section>
+            <!--Definiciones Section-->
+            <section class="definiciones">
+                <h2>Mapas Gestionados por el cliente</h2>
+                <p>Un mapa gestionado por el cliente, también conocido como mapa de imagen del lado del cliente, permite
+                    a los usuarios interactuar con diferentes áreas de una imagen que están vinculadas a diferentes
+                    destinos. Estas áreas se definen con etiquetas <code>&lt;area&gt;</code> dentro de un elemento
+                    <code>&lt;map&gt;</code>, que a su vez está asociado a la imagen mediante el atributo
+                    <strong>usemap</strong>.
+                </p>
+                <h3>Ejemplo:</h3>
+                <div class="example-i">
+                    <img src="/images/html5-css3-js.jpg" usemap="#image-map" class="source">
+
+                    <map name="image-map">
+                        <area target="_blank" alt="JavaScript" title="JavaScript"
+                            href="https://developer.mozilla.org/es/docs/Web/JavaScript" coords="265,142,374,252"
+                            shape="rect">
+                        <area target="_blank" alt="Html5" title="Html5"
+                            href="https://developer.mozilla.org/es/docs/Glossary/HTML5"
+                            coords="163,178,104,175,106,208,150,213,149,229,134,232,119,228,118,219,108,220,109,235,131,244,160,238,161,201,119,198,117,186,161,188"
+                            shape="poly">
+                        <area target="_blank" alt="css" title="css" href="https://developer.mozilla.org/es/docs/Web/CSS"
+                            coords="522,207,40" shape="circle">
+                    </map>
+                </div>
+                <h3>En código:</h3>
+                <div class="example">
+                    <pre>
+        <code>&lt;img src="/images/html5-css3-js.jpg" usemap="#image-map"&gt;</code>
+        <code>&lt;map name="image-map"&gt;</code>
+            <code>&lt;area target="_blank" alt="JavaScript" title="JavaScript" href="https://developer.mozilla.org/es/docs/Web/JavaScript" coords="265,142,374,252" shape="rect"&gt;</code>
+            <code>&lt;area target="_blank" alt="Html5" title="Html5" href="https://developer.mozilla.org/es/docs/Glossary/HTML5" coords="163,178,104,175,106,208,150,213,149,229,134,232,119,228,118,219,108,220,109,235,131,244,160,238,161,201,119,198,117,186,161,188" shape="poly"&gt;;</code>
+            <code>&lt;area target="_blank" alt="css" title="css" href="https://developer.mozilla.org/es/docs/Web/CSS" coords="522,207,40" shape="circle"&gt;;</code>
+        <code>&lt;/map&gt;;</code>
+        </pre>
+                </div>
+                <h3>¿Cómo funciona?</h3>
+                <ol>
+                    <li><strong>Definición de la imagen:</strong>
+                        <ul>
+                            <li>Se utiliza la etiqueta <code>&lt;img&gt;</code> para mostrar la imagen.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Creación del mapa:</strong>
+                        <ul>
+                            <li>Se utiliza la etiqueta <code>&lt;map&gt;</code> para definir el mapa de imagen. El
+                                atributo <strong>name</strong> de <code>&lt;map&gt;</code> es importante porque se usará
+                                para vincularlo a la imagen.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Definición de Áreas:</strong>
+                        <ul>
+                            <li>Dentro de <code>&lt;map&gt;</code>, se utilizan etiquetas <code>&lt;area&gt;</code> para
+                                definir las diferentes áreas de la imagen que serán interactivas. </li>
+                        </ul>
+                    </li>
+                    <li><strong>Atributos de <code>&lt;area&gt;</code></strong>
+                        <ul>
+                            <li><strong>shape:</strong> Define la forma del área (ej. <strong>rect</strong> para
+                                rectángulo, <strong>circle</strong> para círculo, <strong>poly</strong> para polígono).
+                            </li>
+                            <li><strong>coords:</strong> Define las coordenadas del área, dependiendo de la forma
+                                especificada.</li>
+                            <li><strong>href:</strong> Especifica la URL a la que se redirige cuando se hace clic en el
+                                área.</li>
+                            <li><strong>alt:</strong> Texto alternativo para el área, importante para la accesibilidad.
+                            </li>
+                        </ul>
+                    </li>
+                    <li><strong>Vinculación imagen-mapa:</strong>
+                        <ul>
+                            <li>El atributo <strong>usemap</strong> de la etiqueta <code>&lt;img&gt;</code> se utiliza
+                                para vincular la imagen al mapa de imagen creado. El valor de <strong>usemap</strong>
+                                comienza con un hashtag (#) seguido del nombre del mapa (el valor del atributo
+                                <strong>name</strong> de la etiqueta <code>&lt;map&gt;</code>).
+                            </li>
+                        </ul>
+                    </li>
+                </ol>
+            </section>
+            <!--Definiciones Section-->
+            <section class="definiciones">
+                <h2>Uso de Tablas</h2>
+                <p>Una tabla es un conjunto estructurado de datos distribuidos en filas y columnas (datos tabulados).
+                    Una tabla permite buscar con rapidez y facilidad valores entre diferentes tipos de datos que
+                    indiquen algún tipo de conexión. Por ejemplo, una persona, su edad y su ciudad de nacimiento.</p>
+                <h3>¿Como funciona?</h3>
+                <p>El aspecto básico de una tabla es que es un elemento rígido. Es fácil interpretar la información
+                    haciendo asociaciones visuales entre los encabezados de las filas y las columnas.</p>
+                <div class="example">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Edad</th>
+                                <th>Ciudad de nacimiento</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Ana</td>
+                                <td>25</td>
+                                <td>Madrid</td>
+                            </tr>
+                            <tr>
+                                <td>Juan</td>
+                                <td>30</td>
+                                <td>Barcelona</td>
+                            </tr>
+                            <tr>
+                                <td>Pedro</td>
+                                <td>28</td>
+                                <td>Valencia</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section><!--Definiciones Section-->
+            <section class="definiciones">
+                <h2>Uso de Marcos Integrados</h2>
+                <p>Es una etiqueta HTML que permite incrustar un documento HTML dentro de otro documento HTML. Es como
+                    una ventana dentro de una página web que muestra contenido de otra página o fuente. Se utiliza
+                    comúnmente para integrar videos de YouTube, mapas de Google Maps, o contenido de otras páginas web
+                    en un sitio.</p>
+                <h3>¿Para qué sirve un iframe?</h3>
+                <h4>Incrustar contenido externo:</h4>
+                <p>Permite mostrar contenido de otras fuentes, como videos, mapas, o incluso páginas web completas,
+                    dentro de una página web sin necesidad de que el usuario salga de la página actual.</p>
+                <h4>Integración de contenido:</h4>
+                <p>Facilita la inserción de elementos multimedia o contenido de terceros de manera sencilla, sin alterar
+                    la estructura principal de la página web.</p>
+                <h4>Mejora la experiencia del usuario:</h4>
+                <p>Al permitir mostrar contenido adicional sin redireccionar a otras páginas, mejora la experiencia de
+                    navegación del usuario.</p>
+                <h3><strong>Ejemplo de mapa integrado usando un iframe:</strong></h3>
+                <div class="example-if">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12361.754640723533!2d-63.81673619387207!3d10.993871346133016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c318fc25f9a8605%3A0x130a0f46e4625ef2!2sCentro%20Venezolano%20Americano%20de%20Margarita%20(Cevamar)!5e1!3m2!1ses!2sve!4v1751317388792!5m2!1ses!2sve"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" class="source-i"></iframe>
+                </div>
+        </main>
+        <!--Aside-->
+        <aside>
+            <form>
+                <div class="buscar">
+                    <input class="buscar-input" type="text" name="search" placeholder="Buscar...">
+                    <button class="buscar-button" type="submit">BUSCAR</button>
+                </div>
+                <h3>Sucribete a Nuestro boletín:</h3>
+                <div>
+                    <input class="suscribete" type="email" name="sucribete" placeholder="Dirección de email*">
+                </div>
+                <p>Simplemente seras informado de los nuevos artículos que se publiquen. Puedes darte de baja cuando
+                    desees. Gracias</p>
+                <div>
+                    <button class="suscribete" type="submit">SUSBRIBETE</button>
+                </div>
+            </form>
+            <h3>Sobre el autor:</h3>
+            <p>Este blog fue creado por un apasionado del desarrollo web con el objetivo de compartir conocimientos
+                clave sobre tecnologías fundamentales como HTML, XML y ASP. A través de este espacio, busco ofrecer una
+                guía accesible tanto para principiantes como para desarrolladores experimentados que deseen profundizar
+                en estos lenguajes.</p><br>
+            <p>Además, este blog marca el inicio de un recorrido por las nuevas posibilidades que HTML5 trae consigo.
+                Exploraremos sus innovaciones y mejoras en comparación con versiones anteriores, así como las mejores
+                prácticas para sacarles el máximo provecho.</p><br>
+            <p>Nos basaremos en el Gran Libro de HTML5, CSS3 y JavaScript, una referencia completa que nos permitirá
+                entender los conceptos desde lo más básico hasta implementaciones más complejas. A lo largo de las
+                publicaciones, veremos cómo integrar HTML5 con otras tecnologías web modernas, como CSS3, JavaScript, y
+                diversas APIs, permitiendo crear sitios web interactivos, dinámicos y adaptativos.</p><br>
+            <p>La idea es construir una comunidad de aprendizaje donde todos podamos compartir conocimientos, resolver
+                dudas y seguir avanzando en el fascinante mundo del desarrollo web. ¡Acompáñame en este viaje y sigamos
+                creciendo juntos!</p>
+            <h3>Artículos Recientes:</h3>
+            <ul>
+                <li><a href="unidad1.html">Introducción al Internet</a></li>
+                <li><a href="unidad2.html">Blog de Tecnologías Web</a></li>
+                <li><a href="unidad4.html">Lenguajes de Script</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <!--Footer-->
+    <footer id="contact">
+        <div class="container-icons">
+            <ul class="social-icons">
+                <li class="icon-content">
+                    <a href="https://www.linkedin.com/in/yaher-cardenas-carache-8b4479222?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                        aria-label="LinkedIn" data-social="linkedin">
+                        <div class="filled"></div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-linkedin" viewBox="0 0 16 16" xml:space="preserve">
+                            <path
+                                d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </a>
+                    <div class="tooltip">LinkedIn</div>
+                </li>
+                <li class="icon-content">
+                    <a href="https://wa.me/584128429900" aria-label="Whatsapp" data-social="whatsapp">
+                        <div class="filled"></div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-whatsapp" viewBox="0 0 16 16" xml:space="preserve">
+                            <path
+                                d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"
+                                fill="currentColor"></path>
+                        </svg>
+                    </a>
+                    <div class="tooltip">Whatsapp</div>
+                </li>
+                <li class="icon-content">
+                    <a href="https://www.instagram.com/yahercardenas?igsh=cTMxZmY1ZWJ3OWg=" aria-label="Instagram"
+                        data-social="instagram">
+                        <div class="filled"></div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-instagram" viewBox="0 0 16 16" xml:space="preserve">
+                            <path
+                                d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                                fill="currentColor"></path>
+                        </svg>
+                    </a>
+                    <div class="tooltip">Instagram</div>
+                </li>
+                <li class="icon-content">
+                    <a href="https://youtube.com/" aria-label="Youtube" data-social="youtube">
+                        <div class="filled"></div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-youtube" viewBox="0 0 16 16" xml:space="preserve">
+                            <path
+                                d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </a>
+                    <div class="tooltip">Youtube</div>
+                </li>
+            </ul>
+        </div>
+        <div class="feet">
+            <p>&copy; 2025 YaherDev. All rights reserved | Creado por Yaher Juseh Cárdenas Carache</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
